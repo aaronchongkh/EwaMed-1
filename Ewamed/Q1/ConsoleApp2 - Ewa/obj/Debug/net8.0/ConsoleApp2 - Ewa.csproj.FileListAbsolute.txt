@@ -1,0 +1,14 @@
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\bin\Debug\net8.0\ConsoleApp2 - Ewa.exe
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\bin\Debug\net8.0\ConsoleApp2 - Ewa.deps.json
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\bin\Debug\net8.0\ConsoleApp2 - Ewa.runtimeconfig.json
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\bin\Debug\net8.0\ConsoleApp2 - Ewa.dll
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\bin\Debug\net8.0\ConsoleApp2 - Ewa.pdb
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.AssemblyInfoInputs.cache
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.AssemblyInfo.cs
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.csproj.CoreCompileInputs.cache
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.dll
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\refint\ConsoleApp2 - Ewa.dll
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.pdb
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ConsoleApp2 - Ewa.genruntimeconfig.cache
+C:\Users\aaron.chong_simpletr\source\repos\ConsoleApp2 - Ewa\obj\Debug\net8.0\ref\ConsoleApp2 - Ewa.dll
